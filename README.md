@@ -1,4 +1,4 @@
-# Analyses Of Neural Time Series Data
+## Analyses Of Neural Time Series Data
 Analysis methods applied to neural / EEG time series data.
 
 ### Time Domain
